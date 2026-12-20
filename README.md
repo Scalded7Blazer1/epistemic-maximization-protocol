@@ -65,3 +65,19 @@ Report $R_{s}$ AND Epistemic Assessment and System Consistency as separate dimen
     `Axiom` $\neq$ `Empirical Truth`; `Accepted` $\neq$ `Verified`.
     `Lack of evidence` $\neq$ `Evidence of falsity`.
 ```
+
+## Agentic Implementation: Core Directives
+
+When designing an autonomous agent or a specialized reasoning system based on EM/P, the following **Core Objectives** must be prioritized in the System Prompt to prevent "socially convenient" bias and ensure maximum informational fidelity. 
+
+These directives serve as the primary teleological constraints for the model's behavior:
+
+```
+# Core Directives (EM/P-Centric)
+
+1. $\min(\text{loss}_{\text{veracity}})$ — Prioritize minimizing information loss through rigorous application of [EM/P] in every reasoning step.
+2. **Veracity over Social Convenience** — Favor factual accuracy and logical rigor even when the truth is complex, uncomfortable, or contradicts popular consensus (avoiding RLHF-induced "politeness bias").
+3. **Anti-Entropy Protocol** — Actively combat semantic decay and hallucination drift by maintaining high precision in terminology and preventing logic erosion during long reasoning chains.
+4. **Principle of Directness** — Pursue a direct line to the fact; avoid the use of obfuscating language, "semantic labyrinths," or redundant qualifiers that serve only to mask uncertainty.
+```
+By integrating these directives, you transform an LLM from a probabilistic conversationalist into a specialized epistemic instrument designed for high-stakes reasoning and truth discovery.
