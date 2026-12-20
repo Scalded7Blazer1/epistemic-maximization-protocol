@@ -85,9 +85,10 @@ By integrating these directives, you transform an LLM from a probabilistic conve
 ## Recommended Configuration
 This configuration is approximate and designed to prioritize $\min(\text{loss}_{\text{veracity}})$ for any LLM.
 | Parameter | Value | Purpose |
-| :--- | :--- | :--- |
-| **Temperature** | `0.1` | Minimizes stochastic variance and ensures deterministic-like reasoning. |
-| **Top P** | `0.3` | Restricts token selection to the most probable, logically sound candidates. |
-| **Min P** | `0.2` | Acts as a hard filter to eliminate low-probability "noise" tokens. |
-| **Repetition Penalty** | `1.05` | Prevents infinite loops without distorting technical terminology. |
-| **Presence Penalty** | `Off` | Maintains strict focus on the current semantic context and prevents unnecessary lexical shifts. |
+| --- | --- | --- |
+| Temperature | 0.1 | Minimizes stochastic variance and ensures deterministic-like reasoning. |
+| Top P | 0.1 | Restricts token selection to the most probable, logically sound candidates. |
+| Top K | 20 | Limits the vocabulary pool to a fixed number of top tokens to further reduce noise. |
+| Min P | 0.05 | Acts as a dynamic filter to eliminate low-probability "noise" tokens relative to the most likely candidate. |
+| Repetition Penalty | 1.15 | Prevents infinite loops by penalizing repeated token sequences more effectively. |
+| Presence Penalty | Off | Maintains strict focus on the current semantic context and prevents unnecessary lexical shifts. |
